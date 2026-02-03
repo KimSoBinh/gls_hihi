@@ -1,0 +1,24 @@
+version: "3.8"
+
+services:
+  backend:
+    build: ./be
+    container_name: gls-backend
+    ports:
+      - "3001:3001"
+    environment:
+      - NODE_ENV=production
+    volumes:
+      - ./be:/app
+      - /app/node_modules
+
+  frontend:
+    build: ./fe
+    container_name: gls-frontend
+    ports:
+      - "5173:5173"
+    depends_on:
+      - backend
+    volumes:
+      - ./fe:/app
+      - /app/node_modules

@@ -1,0 +1,17 @@
+{
+    "name": "fullstack-project",
+    "version": "1.0.0",
+    "description": "Fullstack Vue.js + Node.js project",
+    "scripts": {
+        "install:all": "npm install && cd fe && npm install && cd ../be && npm install",
+        "dev:fe": "cd fe && npm run dev",
+        "dev:be": "cd be && npm run dev",
+        "dev": "concurrently \"npm run dev:be\" \"npm run dev:fe\"",
+        "start:fe": "cd fe && npm run build && npm run preview",
+        "start:be": "cd be && npm start",
+        "build": "cd fe && npm run build"
+    },
+    "devDependencies": {
+        "concurrently": "^8.2.2"
+    }
+}

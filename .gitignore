@@ -1,0 +1,17 @@
+# Node
+node_modules/
+
+# Env
+.env
+.env.*
+
+# Build output
+dist/
+build/
+
+# Docker / DB
+mysql_data/
+
+# OS
+.DS_Store
+
